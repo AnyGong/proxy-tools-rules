@@ -17,11 +17,6 @@
       "process_path": [
         "/Applications/Claude.app/Contents/MacOS/Claude"
       ]
-    },
-    {
-       "process_path_regex": [
-          "^/Applications/Claude \\(.*\\)\\.app/Contents/MacOS/Claude$"
-       ]
     }
   ]
 }
