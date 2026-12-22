@@ -2,6 +2,10 @@
   "version": 1,
   "rules": [
     {
+      "domain": [
+        "dnznrvs05pmza.cloudfront.net",
+        "runway-static-assets.s3.amazonaws.com"
+      ],
       "domain_suffix": [
         "midjourney.com",
         "stability.ai",
@@ -20,7 +24,9 @@
         "runway.com",
         "runwayml.com",
         "pika.art",
+        "cdn-luma.com",
         "lumalabs.ai",
+        "heygen.ai",
         "heygen.com",
         "synthesia.io",
         "descript.com",
